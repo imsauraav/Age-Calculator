@@ -1,0 +1,149 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #4203a9, #90bafc);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 500px;
+}
+
+.calculator {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.calculator:hover {
+  transform: translateY(-5px);
+}
+
+.calculator h1 {
+  font-size: 45px;
+  margin-bottom: 30px;
+  color: #ffff76;
+  text-shadow: 0 0 10px rgba(255, 255, 118, 0.5);
+}
+
+.calculator h1 span {
+  color: #fff;
+}
+
+.input-box {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 15px;
+  margin-bottom: 25px;
+  position: relative;
+  cursor: pointer;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 17px;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.input-box button {
+  background: #ffff76;
+  border: none;
+  outline: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.input-box button:hover {
+  background: #fff;
+  box-shadow: 0 0 10px #ffff76;
+}
+
+.clear-btn {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.clear-btn:hover {
+  background: #ff8585;
+  box-shadow: 0 0 10px #ff6b6b;
+}
+
+.input-box input::-webkit-calendar-picker-indicator {
+  filter: invert(0.8);
+  cursor: pointer;
+}
+
+#result {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+#result span {
+  color: #ffff76;
+  font-weight: bold;
+}
+
+#emoji {
+  font-size: 50px;
+  margin-top: 15px;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 480px) {
+  .calculator {
+    padding: 25px 20px;
+  }
+
+  .calculator h1 {
+    font-size: 32px;
+  }
+
+  .btns {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .input-box button {
+    width: 100%;
+  }
+}
